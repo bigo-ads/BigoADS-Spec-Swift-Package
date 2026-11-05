@@ -4,7 +4,12 @@ Swift Package Manager distribution of the BigoADS iOS VPN/spec SDK. This reposit
 
 ## Release
 
-`6.1.0` distributes BigoADS iOS SDK `6.1.0` (version code `60100`, build 104).
+`6.2.0` distributes BigoADS iOS SDK `6.2.0` (version code `60200`, build 107).
+
+## Release notes
+
+- Optimization: Optimized the ad loading process.
+- Fix: Improved audio playback control for ad creatives.
 
 ## Requirements
 
@@ -14,7 +19,7 @@ Swift Package Manager distribution of the BigoADS iOS VPN/spec SDK. This reposit
 ## Add with Xcode
 
 1. Add package dependency `https://github.com/bigo-ads/BigoADS-Spec-Swift-Package.git`.
-2. Select **Exact Version** and enter `6.1.0`.
+2. Select **Exact Version** and enter `6.2.0`.
 3. Add the `BigoADS` product to the app target.
 4. Add `-ObjC` and `-lc++` to Other Linker Flags, preserving `$(inherited)`.
 
@@ -22,8 +27,8 @@ Use either the regular BigoADS package or this spec package in one app, not both
 
 ## Binary artifact
 
-- SDK: `6.1.0` / version code `60100`
-- ZIP: [BigoADS_Spec_60100_104.zip](https://static-fed-oss.adsbigo.com/bigoads-framework/BigoADS_Spec_60100_104.zip)
-- SHA-256: `7145e5742cd448832a33f38da7fa4034de4fad4bb16ca5e0ab42467d9f230459`
+- SDK: `6.2.0` / version code `60200`
+- ZIP: [BigoADS_Spec_60200_107.zip](https://static-fed-oss.adsbigo.com/bigoads-framework/BigoADS_Spec_60200_107.zip)
+- SHA-256: `cc31c2c3f4caf347f34500cea2b9454ccf057e8be3363368520aa5ed4b34f6d6`
 
 Published tags and ZIP files must not be overwritten.
