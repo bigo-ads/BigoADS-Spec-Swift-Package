@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BigoADS",
-            url: "https://static-fed-oss.adsbigo.com/bigoads-framework/BigoADS_Spec_60200_107.zip",
-            checksum: "cc31c2c3f4caf347f34500cea2b9454ccf057e8be3363368520aa5ed4b34f6d6"
+            url: "https://static-fed-oss.adsbigo.com/bigoads-framework/BigoADS_Spec_60300_111.zip",
+            checksum: "de875ba088dc3a3768a214ae8232912997b650a4770fcc8d7700f50058ee67f6"
         )
     ]
 )
